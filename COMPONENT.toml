@@ -3,8 +3,8 @@ name = "SigmaOS-tools-speedtest"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools speedtest - Network speed test client (omacom/omarchy-speedtest parity)"
-upstream = ["https://github.com/omacom/omarchy-speedtest"]
+description = "SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)"
+upstream = ["https://github.com/AaryanSinghChauhan09/sigmaos-speedtest"]
 
 [contract]
 provides = ["latency-stats", "throughput-calc", "result-report"]

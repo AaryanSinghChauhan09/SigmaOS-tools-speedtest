@@ -1,7 +1,7 @@
 //! SigmaOS tools-speedtest component.
 //!
-//! Rust implementation of `omacom/omarchy-speedtest`: Omarchy's network
-//! speed test client for speed.omarchy.org (upstream: Go single binary).
+//! Rust implementation of `AaryanSinghChauhan09/sigmaos-speedtest`: SigmaOS's network
+//! speed test client for speed.sigmaos.org (upstream: Go single binary).
 //!
 //! This port implements the measurement model: latency ping samples,
 //! download/upload throughput calculation from byte counts and timings,

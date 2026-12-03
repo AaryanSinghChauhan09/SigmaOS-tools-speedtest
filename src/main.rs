@@ -4,7 +4,7 @@ use sigmaos_tools_speedtest::{LatencyStats, PingSample, download_bytes, format_t
 
 fn main() {
     // Demo mode: simulate a test with canned measurements (real network
-    // I/O against speed.omarchy.org is out of scope for this port).
+    // I/O against speed.sigmaos.org is out of scope for this port).
     let samples: Vec<PingSample> = (0..5).map(|i| PingSample { rtt_ms: 12.0 + i as f64 * 2.0 }).collect();
     let latency = ping_stats(&samples, 5, 5);
     let dl = download_bytes(25_000_000, 2.5);

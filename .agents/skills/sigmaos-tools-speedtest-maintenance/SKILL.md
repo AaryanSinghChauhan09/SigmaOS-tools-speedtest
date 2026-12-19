@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-speedtest-maintenance
-description: Maintain SigmaOS-tools-speedtest (system): SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
+description: "Maintain SigmaOS-tools-speedtest (system): SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)"
 ---
 
 # SigmaOS-tools-speedtest Maintenance & Parity Skill

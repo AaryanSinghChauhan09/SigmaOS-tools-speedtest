@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `latency-stats`, `throughput-calc`, `result-report`
 
+## CLI
+
+```
+usage: sigmaos-tools-speedtest [--server host:port] [--down-bytes N] [--up-bytes N]
+```
+
 ## Next milestone
 
 Hardware and runtime integration

@@ -4,7 +4,7 @@ SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmao
 
 ## Component contract
 
-- **Provides:** latency-stats, throughput-calc, result-report
+- **Provides:** `latency-stats`, `throughput-calc`, `result-report`
 - **Maturity:** Implemented
 - **Language:** rust
 

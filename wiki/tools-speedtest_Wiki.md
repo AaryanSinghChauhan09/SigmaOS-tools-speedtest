@@ -1,6 +1,6 @@
 # SigmaOS-tools-speedtest Component Wiki
 
-SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
+Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
 
 ## Component contract
 

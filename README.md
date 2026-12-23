@@ -1,6 +1,6 @@
 # SigmaOS-tools-speedtest
 
-- **Description:** SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
+- **Description:** Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 6 source file(s), ~541 non-empty LOC
 - **Tests:** `tests/` present

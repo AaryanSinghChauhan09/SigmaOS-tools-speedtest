@@ -1,10 +1,10 @@
 # SigmaOS-tools-speedtest
 
-SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
+Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
 
 ## Overview
 
-`SigmaOS-tools-speedtest` — SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity). It follows the fleet-wide
+`SigmaOS-tools-speedtest` — Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

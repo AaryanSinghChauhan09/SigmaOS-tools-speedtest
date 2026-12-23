@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-speedtest` code, tests, manifes
 |-------|-------|
 | **Name** | `SigmaOS-tools-speedtest` |
 | **Kebab** | `tools-speedtest` |
-| **Description** | SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity) |
+| **Description** | Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity) |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
